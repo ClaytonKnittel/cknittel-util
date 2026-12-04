@@ -1,6 +1,6 @@
 #[macro_export]
 macro_rules! debug_assert_le {
-  ($lhs:tt, $rhs:tt) => {
+  ($lhs:expr, $rhs:expr) => {
     if cfg!(debug_assertions) {
       let lhs = $lhs;
       let rhs = $rhs;
@@ -11,7 +11,7 @@ macro_rules! debug_assert_le {
 
 #[macro_export]
 macro_rules! debug_assert_lt {
-  ($lhs:tt, $rhs:tt) => {
+  ($lhs:expr, $rhs:expr) => {
     if cfg!(debug_assertions) {
       let lhs = $lhs;
       let rhs = $rhs;
@@ -22,7 +22,7 @@ macro_rules! debug_assert_lt {
 
 #[macro_export]
 macro_rules! debug_assert_ge {
-  ($lhs:tt, $rhs:tt) => {
+  ($lhs:expr, $rhs:expr) => {
     if cfg!(debug_assertions) {
       let lhs = $lhs;
       let rhs = $rhs;
@@ -33,7 +33,7 @@ macro_rules! debug_assert_ge {
 
 #[macro_export]
 macro_rules! debug_assert_gt {
-  ($lhs:tt, $rhs:tt) => {
+  ($lhs:expr, $rhs:expr) => {
     if cfg!(debug_assertions) {
       let lhs = $lhs;
       let rhs = $rhs;
