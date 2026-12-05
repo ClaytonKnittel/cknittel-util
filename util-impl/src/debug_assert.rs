@@ -4,7 +4,7 @@ macro_rules! debug_assert_le {
     if cfg!(debug_assertions) {
       let lhs = $lhs;
       let rhs = $rhs;
-      ::core::assert!(lhs <= rhs, "Expected {lhs} <= {rhs}");
+      ::core::assert!(lhs <= rhs, "Expected {lhs:?} <= {rhs:?}");
     }
   };
 }
@@ -15,7 +15,7 @@ macro_rules! debug_assert_lt {
     if cfg!(debug_assertions) {
       let lhs = $lhs;
       let rhs = $rhs;
-      ::core::assert!(lhs < rhs, "Expected {lhs} < {rhs}");
+      ::core::assert!(lhs < rhs, "Expected {lhs:?} < {rhs:?}");
     }
   };
 }
@@ -26,7 +26,7 @@ macro_rules! debug_assert_ge {
     if cfg!(debug_assertions) {
       let lhs = $lhs;
       let rhs = $rhs;
-      ::core::assert!(lhs >= rhs, "Expected {lhs} >= {rhs}");
+      ::core::assert!(lhs >= rhs, "Expected {lhs:?} >= {rhs:?}");
     }
   };
 }
@@ -37,7 +37,7 @@ macro_rules! debug_assert_gt {
     if cfg!(debug_assertions) {
       let lhs = $lhs;
       let rhs = $rhs;
-      ::core::assert!(lhs > rhs, "Expected {lhs} > {rhs}");
+      ::core::assert!(lhs > rhs, "Expected {lhs:?} > {rhs:?}");
     }
   };
 }
