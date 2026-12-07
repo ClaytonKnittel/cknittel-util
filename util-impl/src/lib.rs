@@ -1,3 +1,4 @@
+pub mod array_enumerate_map;
 pub mod debug_assert;
 pub mod hint;
 pub mod iter;
